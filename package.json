@@ -7,9 +7,9 @@
     "start": "HTTP_PORT=3000 ROOT_PATH=$PWD/files node-dev src/index.ts"
   },
   "devDependencies": {
-    "@types/node": "16.11.21",
+    "@types/node": "22",
     "node-dev": "^7.1.0",
     "ts-node": "^10.4.0",
-    "typescript": "^4.5.5"
+    "typescript": "5.9.3"
   }
 }
